@@ -1,0 +1,28 @@
+.header{
+  display: flex;
+  justify-content: center;
+}
+
+.navBar{
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    width: 40%;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+    background-color: #f9f9f9;
+    width: 100rem;
+    padding: 10px 20px;
+    margin-bottom: 20px;
+    display: flex;
+    gap: 15px; 
+    align-Items: center;
+    justify-content: space-around;
+}
+.link {
+    font-weight: 600;
+    text-Decoration: none;
+    padding: 5px 8px;
+}
+.separator{
+    color: #777;
+}

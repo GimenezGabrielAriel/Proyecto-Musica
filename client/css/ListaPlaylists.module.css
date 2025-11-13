@@ -1,0 +1,20 @@
+.container{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center ;
+}
+
+.link {
+    font-size: 150%;
+    font-weight: 600;
+    text-Decoration: none;
+    padding: 5px 8px;
+    color: rgba(43, 51, 87, 0.87);
+
+}
+
+.link:hover{
+    color: rgba(90, 97, 131, 0.87)
+}
